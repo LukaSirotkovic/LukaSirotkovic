@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-label="Hi, I'm Luka. Master of Software Engineering, building AI automations and web apps that make work simpler.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Hi, I'm Luka. Master of Software Engineering, building AI automations and web apps that make work simpler.">
   <style>
     .glow { animation: pulse 4s ease-in-out infinite; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
@@ -12,28 +12,20 @@
     @keyframes rot { 0% { opacity: 0; transform: translateY(6px); } 5%, 21% { opacity: 1; transform: translateY(0); } 25%, 100% { opacity: 0; transform: translateY(-6px); } }
     .caret { animation: blink 1s step-end infinite; }
     @keyframes blink { 50% { fill-opacity: 0; } }
-    .hi { font-weight: 800; fill: #e6edf3; }
+    .hi { font-weight: 800; }
     .sub { font-weight: 700; fill: url(#lk-tg); }
+    /* text that sits on the page background, not on a card: dark text on GitHub's light theme */
+    .ot { fill: #e6edf3; }
+    .od { fill: #a9b1d6; }
+    @media (prefers-color-scheme: light) { .ot { fill: #1f2328; } .od { fill: #57606a; } }
   </style>
 <defs><linearGradient id="lk-tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bb9af7"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient></defs>
-  <defs>
-    <linearGradient id="lk-b" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#bb9af7" stop-opacity=".9"/>
-      <stop offset=".45" stop-color="#7aa2f7" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
-    </linearGradient>
-    <radialGradient id="lk-g" cx="1" cy="0" r="1">
-      <stop offset="0" stop-color="#7aa2f7" stop-opacity=".2"/>
-      <stop offset=".65" stop-color="#7aa2f7" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x="1" y="1" width="838" height="258" rx="16" fill="#1a1b27"/>
-  <rect x="1" y="1" width="838" height="258" rx="16" fill="url(#lk-g)" class="glow"/>
-  <rect x="1" y="1" width="838" height="258" rx="16" fill="none" stroke="url(#lk-b)" stroke-width="1.5"/>
-  <text x="40" y="92" class="hi" style="font-size:40px">Hi, I'm Luka <tspan>&#128075;</tspan></text>
-  <text x="40" y="128" class="sub" style="font-size:18px">Master of Software Engineering</text>
-  <text class="d" style="font-size:15px"><tspan x="40" y="160">Building AI automations and web apps</tspan><tspan x="40" y="182">that make work simpler.</tspan></text>
-  <text x="40" y="218" class="m" style="font-size:15px" fill="#bb9af7">&gt;</text><text x="58" y="218" class="m rot r1" style="font-size:15px" fill="#c0caf5">AI automation that saves time<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text><text x="58" y="218" class="m rot r2" style="font-size:15px" fill="#c0caf5">Angular + TypeScript<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text><text x="58" y="218" class="m rot r3" style="font-size:15px" fill="#c0caf5">From Figma design to production<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text><text x="58" y="218" class="m rot r4" style="font-size:15px" fill="#c0caf5">Code that makes work simpler<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text>
+<g transform="translate(0 -26)">
+  <text x="2" y="92" class="hi ot" style="font-size:40px">Hi, I'm Luka <tspan>&#128075;</tspan></text>
+  <text x="2" y="128" class="sub" style="font-size:18px">Master of Software Engineering</text>
+  <text class="od" style="font-size:15px"><tspan x="2" y="160">Building AI automations and web apps</tspan><tspan x="2" y="182">that make work simpler.</tspan></text>
+  <text x="2" y="218" class="m" style="font-size:15px" fill="#bb9af7">&gt;</text><text x="20" y="218" class="m rot r1 od" style="font-size:15px">AI automation that saves time<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text><text x="20" y="218" class="m rot r2 od" style="font-size:15px">Angular + TypeScript<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text><text x="20" y="218" class="m rot r3 od" style="font-size:15px">From Figma design to production<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text><text x="20" y="218" class="m rot r4 od" style="font-size:15px">Code that makes work simpler<tspan class="caret" fill="#bb9af7">&#9612;</tspan></text>
+  <g transform="translate(28 0)">
   <rect x="500" y="32" width="310" height="196" rx="12" fill="#16161e" stroke="#2f334d"/>
   <circle cx="520" cy="51" r="5" fill="#f7768e"/><circle cx="537" cy="51" r="5" fill="#e0af68"/><circle cx="554" cy="51" r="5" fill="#9ece6a"/>
   <text x="655" y="55" class="m" style="font-size:11px" fill="#565f89" text-anchor="middle">~/luka</text>
@@ -48,4 +40,6 @@
     <tspan x="536" y="211" fill="#e0af68">Making work simpler</tspan>
   </text>
   <circle cx="525" cy="153" r="3" fill="#bb9af7"/><circle cx="525" cy="171" r="3" fill="#7aa2f7"/><circle cx="525" cy="189" r="3" fill="#f7768e"/><circle cx="525" cy="207" r="3" fill="#e0af68"/>
+  </g>
+</g>
 </svg>

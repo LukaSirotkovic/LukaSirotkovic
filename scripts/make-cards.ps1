@@ -49,6 +49,10 @@ function Style([string]$extra = '') {
     .m { font-family: $mono; }
     .lbl { font-size: 12px; font-weight: 700; letter-spacing: 2px; fill: #565f89; }
 $extra
+    /* text that sits on the page background, not on a card: dark text on GitHub's light theme */
+    .ot { fill: #e6edf3; }
+    .od { fill: #a9b1d6; }
+    @media (prefers-color-scheme: light) { .ot { fill: #1f2328; } .od { fill: #57606a; } }
   </style>
 "@
 }
@@ -89,7 +93,10 @@ function Nest([string]$svg, [double]$x, [double]$y, [double]$w, [double]$h) {
   $inner = $svg.Substring($open.Index + $open.Length)
   $inner = $inner.Substring(0, $inner.LastIndexOf('</svg>'))
   $inner = $inner -replace '<title>[^<]*</title>', ''
-  "<svg x=`"$x`" y=`"$y`" width=`"$w`" height=`"$h`" viewBox=`"$vb`">$inner</svg>"
+  # keep a fill set on the outer <svg> (e.g. the OpenAI logo's colour), the paths inherit it
+  $fill = [regex]::Match($open.Value, '\sfill="([^"]+)"')
+  $fa = if ($fill.Success) { " fill=`"$($fill.Groups[1].Value)`"" } else { '' }
+  "<svg x=`"$x`" y=`"$y`" width=`"$w`" height=`"$h`" viewBox=`"$vb`"$fa>$inner</svg>"
 }
 function VbRatio([string]$svg) { $p = [regex]::Match($svg, 'viewBox="([^"]+)"').Groups[1].Value -split '[\s,]+'; [double]$p[2] / [double]$p[3] }
 
@@ -146,11 +153,10 @@ $sections = @(
 )
 foreach ($s in $sections) {
   Save $s.file @"
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="58" viewBox="0 0 420 58" role="img" aria-label="$($s.title)">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="52" viewBox="0 0 420 52" role="img" aria-label="$($s.title)">
 $(Style)
-$(Frame 0 0 420 58 $s.acc)
-  $(Tile 12 11 36 $s.acc $s.icon)
-  <text x="62" y="36" class="t" style="font-size:19px">$($s.title)</text>
+  $(Tile 1 4 36 $s.acc $s.icon)
+  <text x="50" y="29" class="t ot" style="font-size:20px">$($s.title)</text>
 </svg>
 "@
 }
@@ -164,7 +170,7 @@ function RotStyle {
     @keyframes rot { 0% { opacity: 0; transform: translateY(6px); } 5%, 21% { opacity: 1; transform: translateY(0); } 25%, 100% { opacity: 0; transform: translateY(-6px); } }
     .caret { animation: blink 1s step-end infinite; }
     @keyframes blink { 50% { fill-opacity: 0; } }
-    .hi { font-weight: 800; fill: #e6edf3; }
+    .hi { font-weight: 800; }
     .sub { font-weight: 700; fill: url(#lk-tg); }
 "@
 }
@@ -173,7 +179,7 @@ function RotText([int]$x, [int]$y, [int]$size) {
   $i = 1
   foreach ($l in $rotLines) {
     $t = $l.Replace('+', '+')
-    $out += "<text x=`"$($x + [int]($size * 1.2))`" y=`"$y`" class=`"m rot r$i`" style=`"font-size:$($size)px`" fill=`"#c0caf5`">$t<tspan class=`"caret`" fill=`"$purple`">&#9612;</tspan></text>"
+    $out += "<text x=`"$($x + [int]($size * 1.2))`" y=`"$y`" class=`"m rot r$i od`" style=`"font-size:$($size)px`">$t<tspan class=`"caret`" fill=`"$purple`">&#9612;</tspan></text>"
     $i++
   }
   $out
@@ -199,27 +205,31 @@ $term = @"
 "@
 
 Save 'hero.svg' @"
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-label="$heroLabel">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="$heroLabel">
 $(Style (RotStyle))
 $tg
-$(Frame 0 0 840 260 $purple $blue)
-  <text x="40" y="92" class="hi" style="font-size:40px">Hi, I'm Luka <tspan>&#128075;</tspan></text>
-  <text x="40" y="128" class="sub" style="font-size:18px">Master of Software Engineering</text>
-  <text class="d" style="font-size:15px"><tspan x="40" y="160">Building AI automations and web apps</tspan><tspan x="40" y="182">that make work simpler.</tspan></text>
-  $(RotText 40 218 15)
+<g transform="translate(0 -26)">
+  <text x="2" y="92" class="hi ot" style="font-size:40px">Hi, I'm Luka <tspan>&#128075;</tspan></text>
+  <text x="2" y="128" class="sub" style="font-size:18px">Master of Software Engineering</text>
+  <text class="od" style="font-size:15px"><tspan x="2" y="160">Building AI automations and web apps</tspan><tspan x="2" y="182">that make work simpler.</tspan></text>
+  $(RotText 2 218 15)
+  <g transform="translate(28 0)">
 $term
+  </g>
+</g>
 </svg>
 "@
 
 Save 'hero-mobile.svg' @"
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" role="img" aria-label="$heroLabel">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="$heroLabel">
 $(Style (RotStyle))
 $tg
-$(Frame 0 0 420 236 $purple $blue)
-  <text x="28" y="72" class="hi" style="font-size:32px">Hi, I'm Luka <tspan>&#128075;</tspan></text>
-  <text x="28" y="106" class="sub" style="font-size:17px">Master of Software Engineering</text>
-  <text class="d" style="font-size:15px"><tspan x="28" y="138">Building AI automations and web apps</tspan><tspan x="28" y="160">that make work simpler.</tspan></text>
-  $(RotText 28 200 14)
+<g transform="translate(0 -36)">
+  <text x="2" y="72" class="hi ot" style="font-size:32px">Hi, I'm Luka <tspan>&#128075;</tspan></text>
+  <text x="2" y="106" class="sub" style="font-size:17px">Master of Software Engineering</text>
+  <text class="od" style="font-size:15px"><tspan x="2" y="138">Building AI automations and web apps</tspan><tspan x="2" y="160">that make work simpler.</tspan></text>
+  $(RotText 2 200 14)
+</g>
 </svg>
 "@
 
@@ -236,6 +246,7 @@ function Chips([int]$x, [int]$y, [int]$w, [int]$h, [int]$gap, [int]$logoSize, [i
   $out = ''
   foreach ($a in $ai) {
     $ly = $y + ($h - $logoSize) / 2
+    $out += "<rect x=`"$x`" y=`"$y`" width=`"$w`" height=`"$h`" rx=`"12`" fill=`"$bg`"/>"
     $out += "<rect x=`"$x`" y=`"$y`" width=`"$w`" height=`"$h`" rx=`"12`" fill=`"$($a.c)`" fill-opacity=`".12`" stroke=`"$($a.c)`" stroke-opacity=`".45`"/>"
     $out += (Nest $logo[$a.k] ($x + 14) $ly $logoSize $logoSize)
     $out += "<text x=`"$($x + 22 + $logoSize)`" y=`"$($y + $h / 2 + $fs * 0.36)`" style=`"font-size:$($fs)px;font-weight:600`" fill=`"#e6edf3`">$($a.n)</text>"
@@ -247,26 +258,24 @@ $stackLabel = 'Tech stack: TypeScript, Astro, Angular, HTML, CSS, JavaScript, No
 
 $h1 = 54; $w1 = $h1 * (VbRatio $sk1)
 Save 'stack.svg' @"
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" role="img" aria-label="$stackLabel">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="$stackLabel">
 $(Style)
-$(Frame 0 0 840 236 $blue $purple)
-  <text x="32" y="42" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
-  $(Nest $sk1 32 56 $w1 $h1)
-  <text x="32" y="148" class="lbl">AI TOOLS</text>
-  $(Chips 32 162 160 46 14 24 15)
+  <text x="2" y="14" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
+  $(Nest $sk1 0 28 $w1 $h1)
+  <text x="2" y="120" class="lbl">AI TOOLS</text>
+  $(Chips 1 133 160 46 14 24 15)
 </svg>
 "@
 
-$w2 = 364; $h2 = $w2 / (VbRatio $sk2)
-$aiY = [int](58 + $h2 + 40)
-$mh = $aiY + 14 + 44 + 26
+$w2 = 418; $h2 = $w2 / (VbRatio $sk2)
+$aiY = [int](28 + $h2 + 36)
+$mh = $aiY + 13 + 46
 Save 'stack-mobile.svg' @"
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="$mh" viewBox="0 0 420 $mh" role="img" aria-label="$stackLabel">
 $(Style)
-$(Frame 0 0 420 $mh $blue $purple)
-  <text x="28" y="42" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
-  $(Nest $sk2 28 56 $w2 $h2)
-  <text x="28" y="$aiY" class="lbl">AI TOOLS</text>
-  $(Chips 28 ($aiY + 14) 116 44 8 20 14)
+  <text x="2" y="14" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
+  $(Nest $sk2 0 28 $w2 $h2)
+  <text x="2" y="$aiY" class="lbl">AI TOOLS</text>
+  $(Chips 1 ($aiY + 13) 132 45 11 22 15)
 </svg>
 "@
