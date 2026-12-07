@@ -43,9 +43,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovicGithubLook/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovicGithubLook/output/github-snake.svg" />
-    <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovicGithubLook/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovic/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovic/output/github-snake.svg" />
+    <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovic/output/github-snake.svg" />
   </picture>
 </p>
 
