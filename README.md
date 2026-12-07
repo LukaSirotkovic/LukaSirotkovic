@@ -28,14 +28,10 @@
 
 <img src="assets/section-stats.svg" alt="GitHub stats" />
 
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LukaSirotkovic&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LukaSirotkovic&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LukaSirotkovic&theme=tokyonight&hide_border=true&border_radius=16" alt="GitHub streak" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovic/output/stats-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovic/output/stats.svg" width="100%" alt="GitHub stats: contributions in the last year, streaks, active days and top languages" />
+</picture>
 
 <br />
 
