@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Luka 👋</h1>
-<h3 align="center">Master of Software Engineering · building web apps and AI automations that make work simpler</h3>
+<h3 align="center">Master of Software Engineering · building AI automations and web apps that make work simpler</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Angular+%2B+TypeScript;From+Figma+design+to+production;AI+automation+that+saves+time;Code+that+makes+work+simpler" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=AI+automation+that+saves+time;Angular+%2B+TypeScript;From+Figma+design+to+production;Code+that+makes+work+simpler" alt="Typing SVG" />
 </p>
 
 ---
@@ -12,18 +12,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">💻 Web apps</h3>
-      <p align="center">I build web applications with <b>Angular</b> and <b>TypeScript</b>, with clean structure and code that is easy to maintain and grow.</p>
+      <h3 align="center">🤖 AI automation</h3>
+      <p align="center">I bring <b>AI</b> into real workflows: automations, integrations and tools that take repetitive work off people's hands.</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎨 Design to code</h3>
-      <p align="center">I turn <b>Figma</b> designs into clean, responsive UI that looks right on every screen, down to the last pixel.</p>
+      <h3 align="center">💻 Web apps</h3>
+      <p align="center">I build web applications with <b>Angular</b> and <b>TypeScript</b>, with clean structure and code that is easy to maintain and grow.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🤖 AI automation</h3>
-      <p align="center">I bring <b>AI</b> into real workflows: automations, integrations and tools that take repetitive work off people's hands.</p>
+      <h3 align="center">🎨 Design to code</h3>
+      <p align="center">I turn <b>Figma</b> designs into clean, responsive UI that looks right on every screen, down to the last pixel.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">⚡ Making work simpler</h3>
