@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="58" viewBox="0 0 420 58" role="img" aria-label="GitHub stats">
+  <style>
+    .glow { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .t { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .d { font-size: 14px; fill: #a9b1d6; }
+    .m { font-family: Consolas, 'Fira Code', 'SF Mono', Menlo, monospace; }
+    .lbl { font-size: 12px; font-weight: 700; letter-spacing: 2px; fill: #565f89; }
+
+  </style>
+  <defs>
+    <linearGradient id="lk-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dcfff" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#7dcfff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="lk-g" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#7dcfff" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#7dcfff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="418" height="56" rx="16" fill="#1a1b27"/>
+  <rect x="1" y="1" width="418" height="56" rx="16" fill="url(#lk-g)" class="glow"/>
+  <rect x="1" y="1" width="418" height="56" rx="16" fill="none" stroke="url(#lk-b)" stroke-width="1.5"/>
+  <rect x="12" y="11" width="36" height="36" rx="9" fill="#7dcfff" fill-opacity=".14" stroke="#7dcfff" stroke-opacity=".35"/><g transform="translate(21 20) scale(0.75)" fill="none" stroke="#7dcfff" stroke-width="2.66666666666667" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></g>
+  <text x="62" y="36" class="t" style="font-size:19px">GitHub stats</text>
+</svg>

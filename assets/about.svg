@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="376" viewBox="0 0 840 376" role="img" aria-label="AI automation: I bring AI into real workflows: automations, integrations and tools that take repetitive work off people's hands. Web apps: I build web applications with Angular and TypeScript, with clean structure and code that is easy to maintain and grow. Design to code: I turn Figma designs into clean, responsive UI that looks right on every screen, down to the last pixel. Making work simpler: I look for slow, manual tasks and use code to make everyday work faster, simpler and less error-prone.">
+  <style>
+    .glow { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .t { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .d { font-size: 14px; fill: #a9b1d6; }
+    .m { font-family: Consolas, 'Fira Code', 'SF Mono', Menlo, monospace; }
+    .lbl { font-size: 12px; font-weight: 700; letter-spacing: 2px; fill: #565f89; }
+
+  </style>
+  <defs>
+    <linearGradient id="lk-b0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bb9af7" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#bb9af7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="lk-g0" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#bb9af7" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="410" height="178" rx="16" fill="#1a1b27"/>
+  <rect x="1" y="1" width="410" height="178" rx="16" fill="url(#lk-g0)" class="glow"/>
+  <rect x="1" y="1" width="410" height="178" rx="16" fill="none" stroke="url(#lk-b0)" stroke-width="1.5"/>
+  <rect x="28" y="26" width="48" height="48" rx="12" fill="#bb9af7" fill-opacity=".14" stroke="#bb9af7" stroke-opacity=".35"/><g transform="translate(40 38) scale(1)" fill="none" stroke="#bb9af7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
+  <text x="92" y="57" class="t">AI automation</text>
+  <text class="d"><tspan x="28" y="112">I bring <tspan fill="#bb9af7" font-weight="600">AI</tspan> into real workflows: automations,</tspan><tspan x="28" y="134">integrations and tools that take repetitive</tspan><tspan x="28" y="156">work off people's hands.</tspan></text>
+  <defs>
+    <linearGradient id="lk-b1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#7aa2f7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="lk-g1" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="429" y="1" width="410" height="178" rx="16" fill="#1a1b27"/>
+  <rect x="429" y="1" width="410" height="178" rx="16" fill="url(#lk-g1)" class="glow"/>
+  <rect x="429" y="1" width="410" height="178" rx="16" fill="none" stroke="url(#lk-b1)" stroke-width="1.5"/>
+  <rect x="456" y="26" width="48" height="48" rx="12" fill="#7aa2f7" fill-opacity=".14" stroke="#7aa2f7" stroke-opacity=".35"/><g transform="translate(468 38) scale(1)" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+  <text x="520" y="57" class="t">Web apps</text>
+  <text class="d"><tspan x="456" y="112">I build web applications with <tspan fill="#7aa2f7" font-weight="600">Angular</tspan> and</tspan><tspan x="456" y="134"><tspan fill="#7aa2f7" font-weight="600">TypeScript</tspan>, with clean structure and code</tspan><tspan x="456" y="156">that is easy to maintain and grow.</tspan></text>
+  <defs>
+    <linearGradient id="lk-b2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7768e" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#f7768e" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="lk-g2" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#f7768e" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#f7768e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="197" width="410" height="178" rx="16" fill="#1a1b27"/>
+  <rect x="1" y="197" width="410" height="178" rx="16" fill="url(#lk-g2)" class="glow"/>
+  <rect x="1" y="197" width="410" height="178" rx="16" fill="none" stroke="url(#lk-b2)" stroke-width="1.5"/>
+  <rect x="28" y="222" width="48" height="48" rx="12" fill="#f7768e" fill-opacity=".14" stroke="#f7768e" stroke-opacity=".35"/><g transform="translate(40 234) scale(1)" fill="none" stroke="#f7768e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></g>
+  <text x="92" y="253" class="t">Design to code</text>
+  <text class="d"><tspan x="28" y="308">I turn <tspan fill="#f7768e" font-weight="600">Figma</tspan> designs into clean, responsive UI</tspan><tspan x="28" y="330">that looks right on every screen, down to</tspan><tspan x="28" y="352">the last pixel.</tspan></text>
+  <defs>
+    <linearGradient id="lk-b3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0af68" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#e0af68" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="lk-g3" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#e0af68" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#e0af68" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="429" y="197" width="410" height="178" rx="16" fill="#1a1b27"/>
+  <rect x="429" y="197" width="410" height="178" rx="16" fill="url(#lk-g3)" class="glow"/>
+  <rect x="429" y="197" width="410" height="178" rx="16" fill="none" stroke="url(#lk-b3)" stroke-width="1.5"/>
+  <rect x="456" y="222" width="48" height="48" rx="12" fill="#e0af68" fill-opacity=".14" stroke="#e0af68" stroke-opacity=".35"/><g transform="translate(468 234) scale(1)" fill="none" stroke="#e0af68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></g>
+  <text x="520" y="253" class="t">Making work simpler</text>
+  <text class="d"><tspan x="456" y="308">I look for slow, manual tasks and use <tspan fill="#e0af68" font-weight="600">code</tspan></tspan><tspan x="456" y="330">to make everyday work faster, simpler and</tspan><tspan x="456" y="352">less error-prone.</tspan></text>
+</svg>
