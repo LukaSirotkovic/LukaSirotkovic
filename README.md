@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Luka 👋</h1>
-<h3 align="center">Software Engineer (MSc) building web apps and AI automations that make work simpler</h3>
+<h3 align="center">Master of Software Engineering · building web apps and AI automations that make work simpler</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Angular+%2B+TypeScript;From+Figma+design+to+production;AI+automation+that+saves+time;Code+that+makes+work+simpler" alt="Typing SVG" />
