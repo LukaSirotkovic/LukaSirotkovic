@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-label="Design to code: I turn Figma designs into clean, responsive UI that looks right on every screen, down to the last pixel.">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7768e" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#f7768e" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="g" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#f7768e" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#f7768e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .glow { animation: pulse 4s ease-in-out .3s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .t { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .d { font-size: 14px; fill: #a9b1d6; }
+    .h { fill: #f7768e; font-weight: 600; }
+    .n { font-size: 13px; font-family: Consolas, 'Fira Code', monospace; fill: #f7768e; opacity: .6; }
+  </style>
+  <g class="card">
+    <rect x="1" y="1" width="418" height="178" rx="16" fill="#1a1b27"/>
+    <rect x="1" y="1" width="418" height="178" rx="16" fill="url(#g)" class="glow"/>
+    <rect x="1" y="1" width="418" height="178" rx="16" fill="none" stroke="url(#b)" stroke-width="1.5"/>
+    <rect x="28" y="26" width="48" height="48" rx="12" fill="#f7768e" fill-opacity=".14" stroke="#f7768e" stroke-opacity=".35"/>
+    <g transform="translate(40 38)" fill="none" stroke="#f7768e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></g>
+    <text x="92" y="57" class="t">Design to code</text>
+    <text x="392" y="55" class="n" text-anchor="end">03</text>
+    <text class="d"><tspan x="28" y="112">I turn <tspan class="h">Figma</tspan> designs into clean, responsive UI</tspan><tspan x="28" y="134">that looks right on every screen, down to</tspan><tspan x="28" y="156">the last pixel.</tspan></text>
+  </g>
+</svg>

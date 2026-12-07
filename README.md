@@ -9,28 +9,14 @@
 
 ### 🚀 About me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🤖 AI automation</h3>
-      <p align="center">I bring <b>AI</b> into real workflows: automations, integrations and tools that take repetitive work off people's hands.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">💻 Web apps</h3>
-      <p align="center">I build web applications with <b>Angular</b> and <b>TypeScript</b>, with clean structure and code that is easy to maintain and grow.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎨 Design to code</h3>
-      <p align="center">I turn <b>Figma</b> designs into clean, responsive UI that looks right on every screen, down to the last pixel.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚡ Making work simpler</h3>
-      <p align="center">I look for slow, manual tasks and use <b>code</b> to make everyday work faster, simpler and less error-prone.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/about-ai.svg" width="49%" alt="AI automation: I bring AI into real workflows: automations, integrations and tools that take repetitive work off people's hands." />
+  <img src="assets/about-web.svg" width="49%" alt="Web apps: I build web applications with Angular and TypeScript, with clean structure and code that is easy to maintain and grow." />
+</p>
+<p align="center">
+  <img src="assets/about-design.svg" width="49%" alt="Design to code: I turn Figma designs into clean, responsive UI that looks right on every screen, down to the last pixel." />
+  <img src="assets/about-simpler.svg" width="49%" alt="Making work simpler: I look for slow, manual tasks and use code to make everyday work faster, simpler and less error-prone." />
+</p>
 
 ---
 
