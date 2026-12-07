@@ -48,8 +48,6 @@
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
 
-**Also using:** RxJS · Angular Material · SCSS · Angular CLI · Claude Code
-
 ---
 
 ### 📊 GitHub stats
