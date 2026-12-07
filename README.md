@@ -48,9 +48,3 @@
     <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/LukaSirotkovic/LukaSirotkovic/output/github-snake.svg" />
   </picture>
 </p>
-
-<br />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=LukaSirotkovic&color=7aa2f7&style=flat-square" alt="Profile views" />
-</p>
