@@ -40,7 +40,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,vite,nodejs,git,github,figma,vscode" alt="Tech stack" />
 </p>
 
-**Also using:** React Query · Zustand · CSS Modules · Turborepo · Framer
+**Also using:** RxJS · Angular Material · SCSS · Angular CLI · Claude Code
 
 ---
 
