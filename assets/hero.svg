@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Hi, I'm Luka. Master of Software Engineering, building AI automations and web apps that make work simpler.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="203" viewBox="0 0 840 203" role="img" aria-label="Hi, I'm Luka. Master of Software Engineering, building AI automations and web apps that make work simpler.">
   <style>
     .glow { animation: pulse 4s ease-in-out infinite; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }

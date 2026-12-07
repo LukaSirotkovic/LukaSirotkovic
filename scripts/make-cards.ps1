@@ -153,10 +153,11 @@ $sections = @(
 )
 foreach ($s in $sections) {
   Save $s.file @"
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="52" viewBox="0 0 420 52" role="img" aria-label="$($s.title)">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="76" viewBox="0 0 420 76" role="img" aria-label="$($s.title)">
 $(Style)
-  $(Tile 1 4 36 $s.acc $s.icon)
-  <text x="50" y="29" class="t ot" style="font-size:20px">$($s.title)</text>
+  <!-- the top 40px are the gap to the previous section, so README needs no <br> spacers -->
+  $(Tile 1 40 36 $s.acc $s.icon)
+  <text x="50" y="65" class="t ot" style="font-size:20px">$($s.title)</text>
 </svg>
 "@
 }
@@ -205,7 +206,7 @@ $term = @"
 "@
 
 Save 'hero.svg' @"
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="$heroLabel">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="203" viewBox="0 0 840 203" role="img" aria-label="$heroLabel">
 $(Style (RotStyle))
 $tg
 <g transform="translate(0 -26)">
@@ -221,7 +222,7 @@ $term
 "@
 
 Save 'hero-mobile.svg' @"
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="$heroLabel">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" role="img" aria-label="$heroLabel">
 $(Style (RotStyle))
 $tg
 <g transform="translate(0 -36)">
@@ -258,23 +259,23 @@ $stackLabel = 'Tech stack: TypeScript, Astro, Angular, HTML, CSS, JavaScript, No
 
 $h1 = 54; $w1 = $h1 * (VbRatio $sk1)
 Save 'stack.svg' @"
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="$stackLabel">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="175" viewBox="0 0 840 175" role="img" aria-label="$stackLabel">
 $(Style)
-  <text x="2" y="14" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
-  $(Nest $sk1 0 28 $w1 $h1)
-  <text x="2" y="120" class="lbl">AI TOOLS</text>
-  $(Chips 1 133 160 46 14 24 15)
+  <text x="2" y="9" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
+  $(Nest $sk1 0 23 $w1 $h1)
+  <text x="2" y="115" class="lbl">AI TOOLS</text>
+  $(Chips 1 128 160 46 14 24 15)
 </svg>
 "@
 
 $w2 = 418; $h2 = $w2 / (VbRatio $sk2)
-$aiY = [int](28 + $h2 + 36)
+$aiY = [int](23 + $h2 + 36)
 $mh = $aiY + 13 + 46
 Save 'stack-mobile.svg' @"
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="$mh" viewBox="0 0 420 $mh" role="img" aria-label="$stackLabel">
 $(Style)
-  <text x="2" y="14" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
-  $(Nest $sk2 0 28 $w2 $h2)
+  <text x="2" y="9" class="lbl">LANGUAGES &amp; FRAMEWORKS</text>
+  $(Nest $sk2 0 23 $w2 $h2)
   <text x="2" y="$aiY" class="lbl">AI TOOLS</text>
   $(Chips 1 ($aiY + 13) 132 45 11 22 15)
 </svg>
