@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="488" viewBox="0 0 420 488" role="img" aria-label="657 contributions in the last year. Current streak 3 days, longest streak 7 days, 83 active days. Top languages: CSS 29.3%, HTML 27.2%, PHP 14.1%, TypeScript 10.7%, JavaScript 10.0%.">
+<style>
+    .glow { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .t { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .d { font-size: 13px; fill: #a9b1d6; }
+    .big { font-size: 40px; font-weight: 800; }
+    .v { font-size: 22px; font-weight: 700; }
+    .u { font-size: 13px; font-weight: 600; }
+    .k { font-size: 12px; fill: #737aa2; }
+  </style>
+<defs>
+    <linearGradient id="ba" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dcfff" stop-opacity=".9"/><stop offset=".45" stop-color="#7dcfff" stop-opacity=".2"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="ga" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#7dcfff" stop-opacity=".2"/><stop offset=".65" stop-color="#7dcfff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="418" height="234" rx="16" fill="#1a1b27"/>
+  <rect x="1" y="1" width="418" height="234" rx="16" fill="url(#ga)" class="glow"/>
+  <rect x="1" y="1" width="418" height="234" rx="16" fill="none" stroke="url(#ba)" stroke-width="1.5"/>
+  <defs><linearGradient id="bara" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#7dcfff"/></linearGradient>
+  <linearGradient id="numa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dcfff"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient></defs>
+  <rect x="28" y="26" width="48" height="48" rx="12" fill="#7dcfff" fill-opacity=".14" stroke="#7dcfff" stroke-opacity=".35"/>
+  <g transform="translate(40 38)" fill="none" stroke="#7dcfff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></g>
+  <text x="92" y="57" class="t">Activity</text>
+  <text x="28" y="134" class="big" fill="url(#numa)">657</text>
+  <text x="28" y="156" class="d">contributions in the last year</text>
+  <rect x="217" y="147" width="10" height="3" rx="3" fill="url(#bara)"/><rect x="232" y="147" width="10" height="3" rx="3" fill="url(#bara)"/><rect x="247" y="147" width="10" height="3" rx="3" fill="url(#bara)"/><rect x="262" y="147" width="10" height="3" rx="3" fill="url(#bara)"/><rect x="277" y="120" width="10" height="30" rx="3" fill="url(#bara)"/><rect x="292" y="147" width="10" height="3" rx="3" fill="url(#bara)"/><rect x="307" y="147" width="10" height="3" rx="3" fill="url(#bara)"/><rect x="322" y="146" width="10" height="4" rx="3" fill="url(#bara)"/><rect x="337" y="124" width="10" height="26" rx="3" fill="url(#bara)"/><rect x="352" y="121" width="10" height="29" rx="3" fill="url(#bara)"/><rect x="367" y="92" width="10" height="58" rx="3" fill="url(#bara)"/><rect x="382" y="137" width="10" height="13" rx="3" fill="url(#bara)"/>
+  <text x="217" y="166" class="k">Jan</text>
+  <text x="392" y="166" class="k" text-anchor="end">Dec</text>
+  <text x="28" y="196"><tspan class="v" fill="#9ece6a">3</tspan><tspan class="u" fill="#9ece6a" dx="4">days</tspan></text>
+     <text x="28" y="216" class="k">Current streak</text>
+  <text x="149.33333333333331" y="196"><tspan class="v" fill="#e0af68">7</tspan><tspan class="u" fill="#e0af68" dx="4">days</tspan></text>
+     <text x="149.33333333333331" y="216" class="k">Longest streak</text>
+  <text x="270.66666666666663" y="196"><tspan class="v" fill="#bb9af7">83</tspan><tspan class="u" fill="#bb9af7" dx="4">days</tspan></text>
+     <text x="270.66666666666663" y="216" class="k">Active days</text><defs>
+    <linearGradient id="bl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bb9af7" stop-opacity=".9"/><stop offset=".45" stop-color="#bb9af7" stop-opacity=".2"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#bb9af7" stop-opacity=".2"/><stop offset=".65" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="253" width="418" height="234" rx="16" fill="#1a1b27"/>
+  <rect x="1" y="253" width="418" height="234" rx="16" fill="url(#gl)" class="glow"/>
+  <rect x="1" y="253" width="418" height="234" rx="16" fill="none" stroke="url(#bl)" stroke-width="1.5"/>
+  <defs><clipPath id="clipl"><rect x="28" y="344" width="364" height="10" rx="5"/></clipPath></defs>
+  <rect x="28" y="278" width="48" height="48" rx="12" fill="#bb9af7" fill-opacity=".14" stroke="#bb9af7" stroke-opacity=".35"/>
+  <g transform="translate(40 290)" fill="none" stroke="#bb9af7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+  <text x="92" y="309" class="t">Top languages</text>
+  <g clip-path="url(#clipl)"><rect x="28.0" y="344" width="116.9" height="10" fill="#7aa2f7"/><rect x="144.9" y="344" width="108.5" height="10" fill="#bb9af7"/><rect x="253.3" y="344" width="56.2" height="10" fill="#f7768e"/><rect x="309.5" y="344" width="42.8" height="10" fill="#e0af68"/><rect x="352.3" y="344" width="39.7" height="10" fill="#7dcfff"/></g>
+  <circle cx="33" cy="387" r="5" fill="#7aa2f7"/>
+      <text x="46" y="392" style="font-size:14px;font-weight:600" fill="#e6edf3">CSS</text>
+      <text x="198" y="392" class="d" text-anchor="end">29.3%</text><circle cx="33" cy="415" r="5" fill="#bb9af7"/>
+      <text x="46" y="420" style="font-size:14px;font-weight:600" fill="#e6edf3">HTML</text>
+      <text x="198" y="420" class="d" text-anchor="end">27.2%</text><circle cx="33" cy="443" r="5" fill="#f7768e"/>
+      <text x="46" y="448" style="font-size:14px;font-weight:600" fill="#e6edf3">PHP</text>
+      <text x="198" y="448" class="d" text-anchor="end">14.1%</text><circle cx="227" cy="387" r="5" fill="#e0af68"/>
+      <text x="240" y="392" style="font-size:14px;font-weight:600" fill="#e6edf3">TypeScript</text>
+      <text x="392" y="392" class="d" text-anchor="end">10.7%</text><circle cx="227" cy="415" r="5" fill="#7dcfff"/>
+      <text x="240" y="420" style="font-size:14px;font-weight:600" fill="#e6edf3">JavaScript</text>
+      <text x="392" y="420" class="d" text-anchor="end">10.0%</text>
+</svg>
